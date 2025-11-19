@@ -1,2 +1,5 @@
 This is a second sample text file.
-a new line.
+Added new lines.
+-
+-
+-
