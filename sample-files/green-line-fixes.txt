@@ -1,1 +1,2 @@
 This is a fix from green line.
+Added new line.
