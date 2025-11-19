@@ -1,1 +1,2 @@
 This is a third sample text file.
+added new line.
