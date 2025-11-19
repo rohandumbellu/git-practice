@@ -1,2 +1,4 @@
 This is a third sample text file.
 added new line.
+
+New fix for yellow line.
